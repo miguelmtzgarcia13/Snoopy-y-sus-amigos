@@ -1,0 +1,6 @@
+{
+  "name": "Snoopy Pixel Jump",
+  "description": "Juego de plataformas 2D estilo pixel art con niveles generados aleatoriamente y físicas de salto precisas protagonizado por Snoopy y sus amigos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
